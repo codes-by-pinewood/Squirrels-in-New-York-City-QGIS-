@@ -17,12 +17,12 @@ https://data.cityofnewyork.us/d/krz2-j7bn
 ![Distribution of squirrel fur colors in Central Park](Images/squirrel-fur-analysis.png)
 
 2. Tree Stump Diameter visualization: 
-![Distribution of tree-stump diameter across areas in NYC](Images/tree-stump-distribution.png)
+![Distribution of tree-stump diameter across areas in NYC](Images/tree-stump-diameter-distribution.png)
 
 
 3. Squirrel proximity to Play areas:
 
-![Squirrel proximity to play areas](Images/squirrel-playarea-proximity.png.png)
+![Squirrel proximity to play areas](Images/squirrel-playarea-proximity.png)
 
 4. Model Design for counting points in a polygon: 
 
